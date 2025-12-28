@@ -1,0 +1,8 @@
+-std=c++20
+-D_REENTRANT
+-I./src
+
+-I./external/sdl3-src/include
+-I./external/sdl3_image-src/include
+-I./external/sdl3_mixer-src/include
+-I./external/sdl3_ttf-src/include

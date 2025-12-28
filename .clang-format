@@ -1,0 +1,9 @@
+---
+IndentWidth: 4
+ColumnLimit: 90
+---
+Language: Cpp
+PackConstructorInitializers: BinPack
+PointerAlignment: Left
+FixNamespaceComments: false
+---
